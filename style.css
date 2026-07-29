@@ -1,0 +1,188 @@
+/* Importar fuente con estilo gaming/arcade */
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&family=Open+Sans:wght@600;800&display=swap');
+
+/* Estilos Generales y Fondo */
+body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #0b1528 url('https://images.alphacoders.com/718/718790.png') no-repeat center top fixed;
+    background-size: cover;
+    color: #ffffff;
+}
+
+/* Capa oscura de superposición para mejorar la legibilidad */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    bottom: 0;
+    background: rgba(10, 20, 38, 0.85);
+    z-index: -1;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(180deg, #182848 0%, #0b1426 100%);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    border-bottom: 5px solid #ffcb05;
+    box-shadow: 0 5px 20px rgba(255, 203, 5, 0.3);
+}
+
+header h1 {
+    font-family: 'Titan One', cursive;
+    margin: 0;
+    color: #ffcb05;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 0px #000, -2px -2px 0px #000, 2px -2px 0px #000, -2px 2px 0px #000, 0px 5px 10px rgba(0,0,0,0.8);
+}
+
+header p {
+    color: #e0e6ed;
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-top: 0.5rem;
+    text-shadow: 1px 1px 3px #000;
+}
+
+/* Contenedor Principal */
+main {
+    max-width: 950px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Secciones tipo 'Cofre/Arena' */
+section {
+    background: linear-gradient(145deg, #1c2d4a 0%, #121e33 100%);
+    padding: 2rem;
+    margin-bottom: 2.5rem;
+    border-radius: 16px;
+    border: 3px solid #ffcb05;
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.5), 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+h2 {
+    font-family: 'Titan One', cursive;
+    color: #ffcb05;
+    font-size: 1.8rem;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0px #000;
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #ffcb05;
+    padding-bottom: 0.5rem;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.05rem;
+    color: #dce5f2;
+}
+
+/* Galería de 3 Imágenes (Estilo Cartas) */
+.galeria {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.carta-item {
+    background: #0d1726;
+    border: 3px solid #ffcb05;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carta-item:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(255, 203, 5, 0.4);
+}
+
+.carta-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid #ffcb05;
+}
+
+.carta-item span {
+    display: block;
+    padding: 10px;
+    font-family: 'Titan One', cursive;
+    color: #ffffff;
+    font-size: 1.1rem;
+    background: #182848;
+    text-shadow: 1px 1px 2px #000;
+}
+
+/* Contenedor del Tráiler (Responsivo 16:9) */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 4px solid #ffcb05;
+    box-shadow: 0 0 20px rgba(255, 203, 5, 0.3);
+    background-color: #000000;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Pie de Página */
+footer {
+    background: linear-gradient(180deg, #0b1426 0%, #050a14 100%);
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 5px solid #ffcb05;
+    margin-top: 3rem;
+}
+
+footer h3 {
+    font-family: 'Titan One', cursive;
+    margin-top: 0;
+    color: #ffcb05;
+    text-shadow: 1px 1px 2px #000;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+footer li {
+    background: #182848;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid #ffcb05;
+    font-weight: bold;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
